@@ -11,8 +11,8 @@
 3. Creating sample tests using the REST API
 4. Assertion implementation
 5. Creating a script that generates a PDF with a list of all functionalities along with a list of tests\
-input: name of test Suite \
-output: PDF file with list of each features with tests describing in BDD approach  
+**input**: name of test Suite \
+**output**: PDF file with list of each features with tests describing in BDD approach  
 
 ## Phase 3
 ## Phase 4
