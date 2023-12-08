@@ -25,11 +25,11 @@
 ## Phase 4
 1. Creating a base Docker image that will allow you to run both integration and E2E tests (using browsers)
 2. Creating a script that was automatically created by the release framework: \
-**input**: providing the name of the new framework version
+**input**: providing the name of the new framework version \
 **output**: \
-- boosting the framework version in POM and committing it to the development branch
-- creating a tag on the development branch with the new version number
-- making a merge commit to the master branch 
+   - boosting the framework version in POM and committing it to the development branch
+   - creating a tag on the development branch with the new version number
+   - making a merge commit to the master branch 
 
 ## Phase 5
 1. Implement Selenium Grid solution for at least 2 browsers
