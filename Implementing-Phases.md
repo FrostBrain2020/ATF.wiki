@@ -1,4 +1,8 @@
 # Implementing Phases
+The website shows the framework implementation plan based on individual development phases. Each step will be documented and explained either in the README file or on the wiki pages. The end of each development phase will bump the framework versions.
+
+Here are the individual phases of TAF development:
+
 ## Phase 1
 1. Creating test users used in each test.
 2. Saving created user data to CSV files for reuse in performance tests.
