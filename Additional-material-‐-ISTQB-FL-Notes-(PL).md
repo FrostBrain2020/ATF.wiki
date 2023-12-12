@@ -1,4 +1,4 @@
-## Rozdział pierwszy
+## Rozdział 1
 - Testowanie jest formą kontroli jakości 
 - Zapewnienie jakości to to podejście ukierunkowane na procesy i mające charakter prewencyjny, skupia się na wdrożeniu i udoskonalaniu procesów. 
 - Zasady testowania: 
@@ -15,7 +15,7 @@
   - Implementacja testów (to także priorytetyzacja testów) 
   - Wykonanie testów 
   - Ukończenie testów 
-- Czynniki brane podczas tworzenia testów <span style="color:red">**Przydatne do stworzenia checklisty na pierwszą rozmowę z interesariuszami!!!**</span> 
+- Czynniki brane podczas tworzenia testów **[Przydatne do stworzenia checklisty na pierwszą rozmowę z interesariuszami!!!]**
   - Interesariusze (potrzeby, oczekiwania, wymagania, gotowość do współpracy) 
   - Członkowie zespołu 
   - Dziedzina biznesowa (krytyczność przedmiotu testów, zdefiniowane ryzyka, potrzeby rynku, konkretne uregulowania prawne) 
@@ -25,3 +25,5 @@
   - Cykl wytwarzania oprogramowania
   - Narzędzia (dostępność, łatwość użytkowania, zgodność) 
 - *Rejestr ryzyk* zawiera wykaz ryzyk wraz z informacjami o prawdopodobieństwie, wpływie i sposobie łagodzenia każdego z nich. 
+
+## Rozdział 2
