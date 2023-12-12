@@ -15,10 +15,9 @@
   - Implementacja testów (to także priorytetyzacja testów) 
   - Wykonanie testów 
   - Ukończenie testów 
-- Czynniki brane podczas tworzenia testów 
-> Przydatne do stworzenia checklisty na pierwszą rozmowę z interesariuszami!!! 
-      - Interesariusze (potrzeby, oczekiwania, wymagania, gotowość do współpracy) 
-      - Członkowie zespołu 
+- Czynniki brane podczas tworzenia testów **(Przydatne do stworzenia checklisty na pierwszą rozmowę z interesariuszami!!!)** 
+  - Interesariusze (potrzeby, oczekiwania, wymagania, gotowość do współpracy) 
+  - Członkowie zespołu 
   - Dziedzina biznesowa (krytyczność przedmiotu testów, zdefiniowane ryzyka, potrzeby rynku, konkretne uregulowania prawne) 
   - Czynniki techniczne (architektura oprogramowania) 
   - Ograniczenia związane z projektem (zakres, terminy, budżet, zasoby) 
