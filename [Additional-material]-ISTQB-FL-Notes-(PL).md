@@ -27,3 +27,22 @@
 - *Rejestr ryzyk* zawiera wykaz ryzyk wraz z informacjami o prawdopodobieństwie, wpływie i sposobie łagodzenia każdego z nich. 
 
 ## Rozdział 2
+- **SDLC** - Software Development Lifecycle - określa wzajemne relację między poszczególnymi fazami wytwarzania oprogramowania oraz czynności jakimi należy podjąć w ramach tego procesu. 
+- **TDD** - Test-Driven Development | **ATDD** - Acceptance Test-Driven Development | **BDD** - Behavior-Driven Development \ 
+  **Część wspólna:** Testy traktuje się jako czynnik określający sposób prowadzenia prac programistycznych.
+- **FDD** - Feature-Driven Development 
+- **XP** - eXtream Programming 
+- **DDD* - Domain-Driven Development
+- *Testowanie w projektach zwinnych* = dużo automatyzacji skupionej na testach regresji + testy manualne przy użyciu technik opartych na doświadczeniu. 
+- **Shift Left Approach** - zasada wczesnego testowania
+  - przeglądy specyfikacji z punktu widzenia testowania 
+  - TDD
+  - CI / CD
+  - Analizy statyczne kodu 
+  - Wykonywanie testowania niefunkcyjnego już od poziomu testów modułowych. 
+- Poziomy testów: 
+   I. Testowanie modułowe / jednostkowe / komponentowe 
+   II. Testowanie integracji modułów 
+   III. Testowanie systemów
+   IV. Testowanie integracyjne systemów 
+   V. Testowanie akceptacyjne  
