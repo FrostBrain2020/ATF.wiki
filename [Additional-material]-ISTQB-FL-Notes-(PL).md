@@ -32,7 +32,7 @@
   **Część wspólna:** Testy traktuje się jako czynnik określający sposób prowadzenia prac programistycznych.
 - **FDD** - Feature-Driven Development 
 - **XP** - eXtream Programming 
-- **DDD* - Domain-Driven Development
+- **DDD** - Domain-Driven Development
 - *Testowanie w projektach zwinnych* = dużo automatyzacji skupionej na testach regresji + testy manualne przy użyciu technik opartych na doświadczeniu. 
 - **Shift Left Approach** - zasada wczesnego testowania
   - przeglądy specyfikacji z punktu widzenia testowania 
@@ -40,9 +40,25 @@
   - CI / CD
   - Analizy statyczne kodu 
   - Wykonywanie testowania niefunkcyjnego już od poziomu testów modułowych. 
-- Poziomy testów: 
-   I. Testowanie modułowe / jednostkowe / komponentowe 
-   II. Testowanie integracji modułów 
-   III. Testowanie systemów
-   IV. Testowanie integracyjne systemów 
-   V. Testowanie akceptacyjne  
+- Poziomy testów: \
+   I. Testowanie modułowe / jednostkowe / komponentowe \
+   II. Testowanie integracji modułów \
+   III. Testowanie systemów \
+   IV. Testowanie integracyjne systemów \
+   V. Testowanie akceptacyjne  \
+- Typy testów: 
+  - Testowanie funkcjonalne - "co" powinien robić dany przedmiot testów
+  - Testowanie niefunkcyjne - "jak" jak dobrze zachowuje się dany system 
+> Standard ISO/IEC 25010: \
+> - wydajność \
+> - użyteczność \
+> - niezawodność \
+> - utrzymywalność \
+> - kompatybilność \
+> - zabezpieczenie \
+> - przenaszalność   
+  - Testowanie czarnoskrzynkowe - zewnętrzne 
+  - Testowanie białoskrzynkowe - wewnętrznie 
+- Retest vs. Testowanie regresji \
+  *Retest* - sprawdzenie ponowne naprawionego buga \
+  *Testowanie regresji* - pozwala sprawdzić, czy dana zmiana nie wprowadziła błędów do systemu/modułu. **Zestaw testów regresji powinien się zwiększać po każdej iteracji lub kiedy powstaje nowa wersja produktu.  
