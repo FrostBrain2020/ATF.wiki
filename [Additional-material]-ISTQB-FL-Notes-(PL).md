@@ -45,7 +45,7 @@
    II. Testowanie integracji modułów \
    III. Testowanie systemów \
    IV. Testowanie integracyjne systemów \
-   V. Testowanie akceptacyjne  \
+   V. Testowanie akceptacyjne  
 - Typy testów: 
   - Testowanie funkcjonalne - "co" powinien robić dany przedmiot testów
   - Testowanie niefunkcyjne - "jak" jak dobrze zachowuje się dany system 
@@ -61,4 +61,4 @@
 > - przenaszalność    
 - Retest vs. Testowanie regresji \
   *Retest* - sprawdzenie ponowne naprawionego buga \
-  *Testowanie regresji* - pozwala sprawdzić, czy dana zmiana nie wprowadziła błędów do systemu/modułu. **Zestaw testów regresji powinien się zwiększać po każdej iteracji lub kiedy powstaje nowa wersja produktu.** 
+  *Testowanie regresji* - pozwala sprawdzić, czy dana zmiana nie wprowadziła błędów do systemu/modułu. **(Zestaw testów regresji powinien się zwiększać po każdej iteracji lub kiedy powstaje nowa wersja produktu).** 
