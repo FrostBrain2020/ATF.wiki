@@ -57,8 +57,9 @@
 > - kompatybilność 
 > - zabezpieczenie 
 > - przenaszalność   
-  - Testowanie czarnoskrzynkowe - zewnętrzne 
-  - Testowanie białoskrzynkowe - wewnętrznie 
+-
+     - Testowanie czarnoskrzynkowe - zewnętrzne 
+     - Testowanie białoskrzynkowe - wewnętrznie 
 - Retest vs. Testowanie regresji \
   *Retest* - sprawdzenie ponowne naprawionego buga \
   *Testowanie regresji* - pozwala sprawdzić, czy dana zmiana nie wprowadziła błędów do systemu/modułu. **Zestaw testów regresji powinien się zwiększać po każdej iteracji lub kiedy powstaje nowa wersja produktu.** 
