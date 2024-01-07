@@ -5,3 +5,5 @@ Welcome to the Test Automation Framework (TAF) wiki!
 
 ### Extra materials
 [ISTQB FL Notes (PL)](https://github.com/FrostBrain2020/ATF/wiki/%5BAdditional-material%5D-ISTQB-FL-Notes-(PL))
+[Docker](https://github.com/FrostBrain2020/ATF/wiki/%5BAdditional-material%5D-Docker)
+
